@@ -6,6 +6,8 @@
 
 An online version of the party game Incohearent. One screen, a few friends, a lot of nonsense.
 
+### [▶️ Play it now](https://mrithigashree.github.io/garble/)
+
 <img src="docs/home.png" width="260" alt="Home screen with deck and team setup">
 <img src="docs/card.png" width="260" alt="A card reading Toe Key Oh">
 <img src="docs/answer.png" width="260" alt="The flipped card revealing Tokyo">
@@ -47,7 +49,7 @@ On a keyboard: `→` got it, `←` skip, `Space` flip.
 
 ## 🚀 Run it
 
-There is nothing to install or build.
+Play at **https://mrithigashree.github.io/garble/**, or run your own copy. There is nothing to install or build.
 
 ```bash
 git clone https://github.com/MrithigaShree/garble.git
@@ -57,8 +59,8 @@ open garble/index.html
 ## 🗺️ Roadmap
 
 - [ ] **Custom cards:** write your own phrases and answers, and group them into your own decks
-- [ ] **Play online:** a hosted link that opens straight into the game
-- [ ] **Send a link:** share the game, or a custom deck, with friends in one link
+- [x] **Play online:** a hosted link that opens straight into the game
+- [ ] **Send a link:** share a custom deck with friends in one link
 
 ## 🛠️ Project layout
 
